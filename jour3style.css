@@ -1,0 +1,102 @@
+/* ===== Style sobre (à mettre en FIN de fichier) ===== */
+* { box-sizing: border-box; }
+
+:root{
+  --accent: #0f6b73;    /* bleu-vert sobre */
+  --text: #111;
+  --muted: #555;
+  --bg: #f6f7f8;
+  --card: #ffffff;
+  --border: #e6e6e6;
+}
+
+body{
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+
+  max-width: 980px;
+  margin: 16px auto 60px;
+  padding: 0 16px;
+}
+
+/* Menu plus propre */
+.menu{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.menu > div{
+  background: transparent;
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+}
+
+.menu a{
+  color: var(--text);
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.menu a:hover{
+  background: rgba(15,107,115,0.08);
+  color: var(--accent);
+}
+
+/* Titres et textes: supprimer les couleurs agressives */
+header{ color: var(--text); }
+
+h1, h2, h3{
+  color: var(--text);
+  margin: 18px 0 8px;
+}
+
+h3{ color: var(--accent); }
+
+li{ color: inherit; }
+.souspartie{ color: var(--muted); }
+
+/* Liens */
+a{ color: var(--accent); }
+a:hover{ text-decoration: underline; }
+
+/* Images: ne plus déformer */
+img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 12px auto;
+  border-radius: 12px;
+}
+
+/* Garde tes classes existantes, mais sans tailles “cassantes” */
+.photoviedusol,
+.paillageviedusol,
+.lepaillage2{
+  width: 90%;
+  height: auto;
+  margin: 12px auto;
+}
+
+/* Blocs: effet “carte” léger */
+.bloc1, .partie1{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 14px 0;
+}
+
+/* Eviter un texte trop gros */
+p, li{ font-size: 16px; }
